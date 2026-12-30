@@ -13,6 +13,10 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+    buildTypes {
+        // Signed with this Mac's debug key, so it installs over copies made by build.sh.
+        release { signingConfig = signingConfigs.getByName("debug") }
+    }
     buildFeatures { compose = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }

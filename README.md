@@ -4,6 +4,7 @@ Tracks app use on one Mac and any number of Android devices, and reminds you whi
 
 - `mac/`: SwiftUI app and sync hub. `./build.sh install` builds it and copies it to /Applications.
 - `android/`: Kotlin app. `./build.sh` tests it, builds it, and installs it on phones connected over USB.
+- `website/`: download page with install help. Open `index.html` to view it. `./build.sh` rebuilds the 3D scene from `src/`; `./package.sh` rebuilds both apps into `downloads/`.
 - `shared/`: the distracting-app list and reminder test cases, used by both.
 
 Mac checks: `cd mac && swift run --scratch-path ~/Library/Caches/drift-build/swift DriftChecks ../shared`

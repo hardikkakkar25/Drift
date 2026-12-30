@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drift: see where your day goes</title>
+<meta name="description" content="Drift tracks app use on your Mac and Android devices and interrupts you when a distracting app takes over. Free download for macOS and Android.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#download">Skip to downloads</a>
+
+<header class="bar wide"><div class="glass">
+  <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="28" height="28"><span>Drift</span></a>
+  <nav aria-label="Page">
+    <a href="#download">Download</a>
+    <a href="#setup">Set Up</a>
+    <a href="#troubleshooting">Troubleshooting</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="story" aria-label="What Drift does">
+  <div class="stage"><canvas id="tape" role="img" aria-label="A sample day drawn as three strips, one each for a Mac, a phone and a tablet. Ordinary use lies flat. Time in distracting apps stands up as orange blocks."></canvas></div>
+  <div class="parts">
+    <div class="part wide"><div class="words glass">
+      <h1>See where your day drifts.</h1>
+      <p>Drift shows how long distracting apps really take on your Mac and Android devices, and steps in while it’s happening.</p>
+      <div class="actions">
+        <a class="button mac" href="downloads/Drift-1.0.dmg" download>Download for Mac</a>
+        <a class="button android" href="downloads/Drift-1.0.apk" download>Download for Android</a>
+      </div>
+      <p class="fine">Free. No account needed.</p>
+    </div></div>
+    <div class="part wide"><div class="words glass">
+      <h2>Work lies flat. Drifting stands up.</h2>
+      <p>Each device gets one strip. Social media, video, messaging and games rise out of it, and the longer you stay, the taller they get.</p>
+    </div></div>
+    <div class="part long wide"><div class="words glass">
+      <h2>It gets harder to ignore.</h2>
+      <ol class="marks">
+        <li><b>5 minutes</b> A notification</li>
+        <li><b>10 minutes</b> Another one</li>
+        <li><b>15 minutes</b> A pause that covers the screen</li>
+      </ol>
+      <p>Leave right away, or wait ten seconds to keep going. You can change all the timings.</p>
+    </div></div>
+    <div class="part wide"><div class="words glass">
+      <h2>One day, every device.</h2>
+      <p>Your phones send their day to your Mac over your own Wi-Fi, encrypted with a code only you have. There’s no cloud service.</p>
+    </div></div>
+  </div>
+</section>
+
+<section id="download" class="wide block">
+  <h2>Download Drift</h2>
+  <div class="downloads">
+    <div class="get mac glass">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="2"/><path d="M2.5 18.5h19"/></svg>
+      <h3>Mac</h3>
+      <p>macOS 14 or later, Apple silicon (M1 or newer)</p>
+      <a class="button" href="downloads/Drift-1.0.dmg" download>Download for Mac</a>
+      <p class="fine">Version 1.0, <span data-size="dmg">0.6 MB</span>, disk image</p>
+    </div>
+    <div class="get android glass">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+      <h3>Android</h3>
+      <p>Android 9 or later, phones and tablets</p>
+      <a class="button" href="downloads/Drift-1.0.apk" download>Download for Android</a>
+      <p class="fine">Version 1.0, <span data-size="apk">18.3 MB</span>, APK</p>
+    </div>
+  </div>
+  <p class="note">Drift isn’t in the App Store or on Google Play, so your Mac and phone will ask you to confirm the first time you open it. The steps below show how. <a href="downloads/checksums.txt">SHA-256 checksums</a></p>
+</section>
+
+<section id="setup" class="wide block">
+  <h2>Set up in three steps</h2>
+  <ol class="steps">
+    <li class="glass">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="2"/><path d="M2.5 18.5h19"/></svg>
+      <h3>Install on your Mac</h3>
+      <ol>
+        <li>Open the disk image and drag Drift to Applications.</li>
+        <li>Open Drift. If macOS stops it, <a href="#mac-blocked">allow it in System Settings</a>.</li>
+        <li>Allow notifications when asked.</li>
+        <li>In Drift’s Settings, allow each browser you use, so Drift can tell YouTube from work.</li>
+      </ol>
+    </li>
+    <li class="glass">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+      <h3>Install on Android</h3>
+      <ol>
+        <li>Open this page on the device and download the APK.</li>
+        <li>Open the file. If Android asks, <a href="#android-source">allow installs from your browser</a>.</li>
+        <li>Open Drift and allow each item under Finish setup.</li>
+      </ol>
+    </li>
+    <li class="glass">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9.5a11 11 0 0 1 15 0M7.5 13a6.6 6.6 0 0 1 9 0"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/></svg>
+      <h3>Pair them</h3>
+      <ol>
+        <li>Put both on the same Wi-Fi.</li>
+        <li>On the Mac, open Devices to see the pairing code.</li>
+        <li>On the Android device, open Devices, enter the code and tap Pair.</li>
+      </ol>
+    </li>
+  </ol>
+</section>
+
+<section id="troubleshooting" class="wide block">
+  <h2>Installation troubleshooting</h2>
+  <p class="lead">Find the message or problem you’re seeing.</p>
+
+  <div class="topic">
+  <h3 id="fix-mac">On the Mac</h3>
+  <div class="answers glass">
+    <details id="mac-blocked"><summary>“Apple could not verify Drift is free of malware”</summary><div>
+      <p>The exact wording depends on your version of macOS. It appears because Drift isn’t registered with Apple. If you downloaded it from this page:</p>
+      <ol><li>Click Done in the message. Don’t move Drift to the Trash.</li><li>Open System Settings, then Privacy &amp; Security.</li><li>Scroll down to Security and click Open Anyway next to Drift.</li><li>Confirm with your password or Touch ID.</li></ol>
+      <p>If you don’t see Open Anyway, try opening Drift again first. The button appears only after a blocked attempt.</p></div></details>
+    <details id="mac-unsupported"><summary>Drift isn’t supported on this Mac</summary><div>
+      <p>Drift needs macOS 14 or later and Apple silicon. Choose Apple menu, then About This Mac. If it lists an Intel processor, this version won’t run. If macOS is older than 14, look for an update in System Settings, under General, then Software Update.</p></div></details>
+    <details id="mac-reminders"><summary>No reminders appear</summary><div>
+      <p>Open System Settings, then Notifications, then Drift, and turn on Allow notifications. Also check that a Focus such as Do Not Disturb isn’t on.</p></div></details>
+    <details id="mac-websites"><summary>YouTube shows up as Chrome or Safari</summary><div>
+      <p>Keep the browser open, go to Drift’s Settings and click Allow next to it. If you said no earlier, open System Settings, then Privacy &amp; Security, then Automation, and turn the browser on under Drift.</p>
+      <p>Drift can recognize sites in Safari, Chrome, Brave and Edge.</p></div></details>
+    <details id="mac-again"><summary>My Mac asks for permission again after an update</summary><div>
+      <p>macOS can treat a new version of Drift as a new app. Allow notifications and browsers again. Your history isn’t affected.</p></div></details>
+  </div>
+  </div>
+
+  <div class="topic">
+  <h3 id="fix-android">On Android</h3>
+  <div class="answers glass">
+    <details id="android-source"><summary>“Your phone isn’t allowed to install unknown apps from this source”</summary><div>
+      <p>Tap Settings in the message, turn on Allow from this source for your browser or file app, then go back and tap Install. You can turn it off again afterwards.</p></div></details>
+    <details id="android-protect"><summary>Google Play Protect shows a warning</summary><div>
+      <p>Play Protect warns about apps it hasn’t seen before. If you downloaded the file from this page, tap More details, then Install anyway. If it came from anywhere else, delete it and download it here.</p></div></details>
+    <details id="android-not-installed"><summary>“App not installed”</summary><div>
+      <p>Check that the device has Android 9 or later and some free storage, then download the file again in case it was cut short.</p>
+      <p>If another copy of Drift is already installed, it may be signed differently. Uninstall it and try again. This removes the history on that device, so sync with your Mac first.</p></div></details>
+    <details id="android-restricted"><summary>Usage access is grayed out, or says “Restricted setting”</summary><div>
+      <ol><li>Touch and hold the Drift icon and tap App info.</li><li>Tap ⋮ in the corner, then Allow restricted settings.</li><li>Go back to Drift and allow Usage access again.</li></ol>
+      <p>If ⋮ isn’t there, try to turn on Usage access once, then look again.</p></div></details>
+    <details id="android-stops"><summary>Reminders stop after a while</summary><div>
+      <p>Android may be closing Drift to save battery. In Drift, open Settings and allow Run in the background. Some phones have an extra battery setting: in App info for Drift, open Battery and choose Unrestricted.</p></div></details>
+    <details id="android-pause"><summary>The full-screen pause doesn’t cover an app</summary><div>
+      <p>Check that Display over other apps is allowed in Drift’s Settings. A few apps, including Android’s own Settings, hide anything drawn over them, so the pause can’t appear there.</p></div></details>
+  </div>
+  </div>
+
+  <div class="topic">
+  <h3 id="fix-sync">Pairing and syncing</h3>
+  <div class="answers glass">
+    <details id="sync-find"><summary>“Can’t find your Mac”</summary><div>
+      <ol><li>Check that the Mac is awake with Drift open, and that both devices are on the same Wi-Fi.</li><li>On the Mac, open System Settings, then Privacy &amp; Security, then Local Network, and turn on Drift if it’s listed.</li><li>On the Mac, open Devices in Drift and note the Mac Address. Enter it on the phone, under Devices.</li></ol></div></details>
+    <details id="sync-campus"><summary>It won’t sync on university, office or hotel Wi-Fi</summary><div>
+      <p>These networks often stop devices from seeing each other. First try entering the Mac Address by hand, as described above. If that fails, connect the Mac and the phone to a personal hotspot from another phone.</p>
+      <p>You don’t need to do this often. Each device keeps its own history and sends it the next time they can connect.</p></div></details>
+    <details id="sync-code"><summary>“The pairing code doesn’t match”</summary><div>
+      <p>Enter the code again from Devices on the Mac. Creating a new code on the Mac disconnects every phone until you enter the new one. If the code is right, set the date and time to automatic on both devices, because sync fails when the clocks are more than a few minutes apart.</p></div></details>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer class="wide block"><p>Drift keeps your history on your own devices for 90 days. It records app and site names, never what you read or type.</p></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
