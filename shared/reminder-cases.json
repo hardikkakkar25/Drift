@@ -1,0 +1,12 @@
+[
+ {"why":"nudge at 5 min, again at 10, full-screen pause from the 3rd on","first":5,"repeat":5,"pauseAfter":3,
+  "spans":[{"drift":true,"seconds":1200}],"expect":[[300,"nudge"],[600,"nudge"],[900,"pause"],[1200,"pause"]]},
+ {"why":"a short look away does not reset the count","first":5,"repeat":5,"pauseAfter":3,
+  "spans":[{"drift":true,"seconds":200},{"drift":false,"seconds":60},{"drift":true,"seconds":100}],"expect":[[360,"nudge"]]},
+ {"why":"a five minute break resets it","first":5,"repeat":5,"pauseAfter":3,
+  "spans":[{"drift":true,"seconds":200},{"drift":false,"seconds":300},{"drift":true,"seconds":295}],"expect":[]},
+ {"why":"pauseAfter 0 never covers the screen","first":1,"repeat":1,"pauseAfter":0,
+  "spans":[{"drift":true,"seconds":240}],"expect":[[60,"nudge"],[120,"nudge"],[180,"nudge"],[240,"nudge"]]},
+ {"why":"ordinary use never reminds","first":1,"repeat":1,"pauseAfter":1,
+  "spans":[{"drift":false,"seconds":900}],"expect":[]}
+]

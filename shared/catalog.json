@@ -1,0 +1,20 @@
+[
+ {"name":"Instagram","cat":"social","domains":["instagram.com"],"mac":[],"android":["com.instagram.android","com.instagram.lite"]},
+ {"name":"Threads","cat":"social","domains":["threads.net","threads.com"],"mac":[],"android":["com.instagram.barcelona"]},
+ {"name":"Facebook","cat":"social","domains":["facebook.com"],"mac":[],"android":["com.facebook.katana","com.facebook.lite"]},
+ {"name":"X","cat":"social","domains":["x.com","twitter.com"],"mac":["maccatalyst.com.atebits.Tweetie2"],"android":["com.twitter.android"]},
+ {"name":"Reddit","cat":"social","domains":["reddit.com"],"mac":[],"android":["com.reddit.frontpage"]},
+ {"name":"Snapchat","cat":"social","domains":["snapchat.com"],"mac":[],"android":["com.snapchat.android"]},
+ {"name":"TikTok","cat":"social","domains":["tiktok.com"],"mac":[],"android":["com.zhiliaoapp.musically","com.ss.android.ugc.trill"]},
+ {"name":"Pinterest","cat":"social","domains":["pinterest.com"],"mac":[],"android":["com.pinterest"]},
+ {"name":"YouTube","cat":"video","domains":["youtube.com"],"mac":[],"android":["com.google.android.youtube"]},
+ {"name":"Netflix","cat":"video","domains":["netflix.com"],"mac":[],"android":["com.netflix.mediaclient"]},
+ {"name":"Prime Video","cat":"video","domains":["primevideo.com"],"mac":["com.amazon.aiv.AIVApp"],"android":["com.amazon.avod.thirdpartyclient"]},
+ {"name":"JioHotstar","cat":"video","domains":["hotstar.com"],"mac":[],"android":["in.startv.hotstar"]},
+ {"name":"Twitch","cat":"video","domains":["twitch.tv"],"mac":[],"android":["tv.twitch.android.app"]},
+ {"name":"WhatsApp","cat":"messaging","domains":["web.whatsapp.com"],"mac":["net.whatsapp.WhatsApp"],"android":["com.whatsapp","com.whatsapp.w4b"]},
+ {"name":"Telegram","cat":"messaging","domains":["web.telegram.org"],"mac":["ru.keepcoder.Telegram","org.telegram.desktop"],"android":["org.telegram.messenger","org.telegram.messenger.web"]},
+ {"name":"Discord","cat":"messaging","domains":["discord.com"],"mac":["com.hnc.Discord"],"android":["com.discord"]},
+ {"name":"Messenger","cat":"messaging","domains":["messenger.com"],"mac":["com.facebook.archon"],"android":["com.facebook.orca"]},
+ {"name":"Chess","cat":"game","domains":["chess.com","lichess.org"],"mac":["com.apple.Chess"],"android":["com.chess","org.lichess.mobileapp"]}
+]
